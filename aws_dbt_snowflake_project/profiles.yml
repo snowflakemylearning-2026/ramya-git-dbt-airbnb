@@ -1,0 +1,26 @@
+aws_dbt_snowflake_project:
+  outputs:
+    dev:
+      account: ODRAUTE-EP57032
+      database: airbnb
+      password: Kushilreddy@1122
+      role: ACCOUNTADMIN
+      schema: dbt_schema
+      threads: 1
+      type: snowflake
+      user: ramyasri
+      warehouse: COMPUTE_WH
+  target: dev
+myproject:
+  outputs:
+    dev:
+      account: zz30272
+      database: dbt_test
+      password: Kushilreddy@1122
+      role: accountadmin
+      schema: dbt_schema
+      threads: 4
+      type: snowflake
+      user: Ramya
+      warehouse: compute_wh
+  target: dev
